@@ -1,0 +1,16 @@
+pandas
+numpy
+pyarrow
+faiss-cpu
+sentence-transformers
+tqdm
+pyyaml
+rapidfuzz
+langdetect
+streamlit
+plotly
+indic-transliteration
+deep-translator
+matplotlib
+googletrans==4.0.0-rc1
+thefuzz[full]
